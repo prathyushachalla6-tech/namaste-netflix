@@ -15,6 +15,14 @@ add below lines to the index.css
 @tailwind components;
 @tailwind utilities;
 
+#Netflix GPT
+
+- Create React App
+- Configured TailwindCSS
+- Header
+- Login Form
+- Sign Up Form
+
 #Features
 -Login/SignUp
     -Sign In/Sign Up Form
@@ -31,3 +39,5 @@ NetflixGPT
    -Search Bar
    -Movie Suggestions
    
+
+For 
