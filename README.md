@@ -1,5 +1,5 @@
 
-
+rafce means -> reactArrowFunctionExportComponent
 To install tailwind below are the steps to fallow:
 step-1:
 npm install -D tailwindcss@3
